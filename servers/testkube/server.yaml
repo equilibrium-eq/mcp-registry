@@ -24,7 +24,7 @@ about:
 source:
   project: https://github.com/kubeshop/testkube
   branch: main
-  commit: 6da58c790ecffdec93de52f6bcd671317a7e2f5c
+  commit: 17437c8659d8384a900aa54c55e01aca88757b8c
   dockerfile: build/mcp-server/Dockerfile
 config:
   description: Configure the connection to the Testkube Control Plane
