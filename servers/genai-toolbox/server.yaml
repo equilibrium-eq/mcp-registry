@@ -19,7 +19,7 @@ about:
   icon: https://www.google.com/s2/favicons?domain=cloud.google.com&sz=64
 source:
   project: https://github.com/googleapis/genai-toolbox
-  commit: 3c29cade24cdea1e61fd5a2a3d598582dbd2516a
+  commit: 6b0ffaa3094cd2303852700274c9f14afc8f25d7
 run:
   command:
     - --stdio
